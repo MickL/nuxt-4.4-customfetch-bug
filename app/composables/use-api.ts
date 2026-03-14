@@ -1,3 +1,4 @@
-export const useApi = createUseFetch({
-    $fetch: useNuxtApp().$api as typeof $fetch,
-});
+export const useApi = createUseFetch((options) => ({
+  $fetch: useNuxtApp().$api,
+  ...options,
+}));

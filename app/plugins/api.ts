@@ -1,11 +1,11 @@
 export default defineNuxtPlugin((nuxtApp) => {
-    const api = $fetch.create({
-        baseURL: 'https://api.nuxt.com',
-    })
+  const api = $fetch.create({
+    baseURL: 'https://api.nuxt.com',
+  });
 
-    return {
-        provide: {
-            api,
-        },
-    }
-})
+  return {
+    provide: {
+      api,
+    },
+  };
+});
